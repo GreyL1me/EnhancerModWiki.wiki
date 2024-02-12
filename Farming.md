@@ -9,4 +9,5 @@ Enhancer Mod doesn't change the base Farming mechanics, instead adding a few new
 ### Sea Beet
 ![](https://github.com/GreyL1me/EnhancerModWiki/blob/main/Farming/Blocks/2024-02-12_20.25.13.png)
 ## Fertilizer
+### Algae
 ### Fertilized Farmland
