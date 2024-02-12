@@ -1,4 +1,4 @@
-Enhancer is a package of features that improve the base game experience without adding new dimensions, bosses, armor and weapon sets, or mobs. Almost all additions are made to give extra uses to existing, sometimes useless items.
+Enhancer is a Minecraft mod for Fabric, available at latest versions. Its features improve the base game experience without adding new dimensions, bosses, armor and weapon sets, or mobs. Almost all additions are made to give extra uses to existing, sometimes useless items.
 
 It also includes a lot of generation changes and a bit of rebalancing. The mod is made to feel and look like vanilla;
 
