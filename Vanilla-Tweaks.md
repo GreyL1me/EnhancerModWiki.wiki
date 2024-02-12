@@ -1,4 +1,11 @@
 Enhancer makes a few changes to the Vanilla experience, altering some items and mobs from the base game.
+## Advancements
+### Balanced Diet
+Added all of the new foods to the requirements.
+### See Sights
+A new advancement, achieved by visiting every Structure Enhancer Mod adds.
+### World of Goo
+A new advancement, achieved by smelting a Lily Pad in a Furnace.
 ## Loot Tables
 ### Blocks
 * Grass doesn't drop Wheat Seeds;
