@@ -20,4 +20,8 @@ All of the following blocks can be used as a replacement for Cobblestone in _all
 * Rails and Chains can be smelted into Iron Nuggests.
 ## Items
 ### Composter
-* Rotten Flesh, Poisonous Potatoes and Spider Eyes can be used in a Composter.
+Rotten Flesh, Poisonous Potatoes and Spider Eyes can be used in the Composter.
+### Books and Enchanted Books
+* Amethyst Book: crafted with 8 Amethyst Shards and a Book. Only Amethyst Books can be enchanted. 
+* Enchanted Book: disenchanting one of those will give back a regular book, so you will need a lot of amethysts if you're going to cycle through different Enchantments on an Enchanting Table.
+
