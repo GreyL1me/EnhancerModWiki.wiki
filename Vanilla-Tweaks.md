@@ -19,4 +19,5 @@ All of the following blocks can be used as a replacement for Cobblestone in _all
 * Slime Balls can be used to craft Torches;
 * Rails and Chains can be smelted into Iron Nuggests.
 ## Items
+### Composter
 * Rotten Flesh, Poisonous Potatoes and Spider Eyes can be used in a Composter.
