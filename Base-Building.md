@@ -5,7 +5,7 @@ Enhancer changes a few existing block's functions and recipes and adds some new 
 Replaces Stone Cutter, now can cut Wood variants and some other materials as well.
 
 ### Enhanced Blast Furnace
-Replaces Blast Furnace, smelts any item at twice the speed.
+Replaces Blast Furnace, smelts any item at twice the speed. Also has a few unique smelting recipes that are unaccessible by other Furnace types: blocks of Raw Ore take the amount of Fuel only 8 of said Ore would take usually, you can smelt Music Disks Relic, 5, Otherside and Pigstep into valuable resources and XP.
 
 # Building
 ### Infused Block of Quartz
