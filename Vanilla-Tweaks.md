@@ -6,6 +6,10 @@ Added all of the new foods to the requirements.
 A new advancement, achieved by visiting every Structure Enhancer Mod adds.
 ### World of Goo
 A new advancement, achieved by smelting a Lily Pad in a Furnace.
+## Potions
+Enhancer makes Potions stackable up to 16, as well as adding 2 new Potions.
+### Potion of the Blind Guardian
+### Potion of the Roaring Star
 ## Loot Tables
 ### Blocks
 * Grass doesn't drop Wheat Seeds;
@@ -25,7 +29,7 @@ All of the following blocks can be used as a replacement for Cobblestone in _all
 ### New Recipes
 * Slime Balls can be used to craft Torches;
 * Rails and Chains can be smelted into Iron Nuggests.
-## Items
+# Items
 ### Composter
 Rotten Flesh, Poisonous Potatoes and Spider Eyes can be used in the Composter.
 ### Books and Enchanted Books
