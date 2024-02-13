@@ -4,6 +4,7 @@ Enhancer adds 8 new Structures to the game, found in different Overworld biomes 
 ![](https://github.com/GreyL1me/EnhancerModWiki/blob/main/Exploration/Screenshots/Structures/Tree%20Ring/2024-02-12_20.24.09.png)
 ## Stella
 ![](https://github.com/GreyL1me/EnhancerModWiki/blob/main/Exploration/Screenshots/Structures/Stella/2024-02-12_20.42.39.png)
+![](https://github.com/GreyL1me/EnhancerModWiki/blob/main/Exploration/Screenshots/Structures/Stella/2024-02-12_20.26.12.png)
 ## Overgrown Stella
 ![](https://github.com/GreyL1me/EnhancerModWiki/blob/main/Exploration/Screenshots/Structures/Overgrown%20Stella/2024-02-12_20.40.43.png)
 ## Plains Ruins
