@@ -16,6 +16,7 @@ Enhancer adds 8 new Structures to the game, found in different Overworld biomes 
 ![](https://github.com/GreyL1me/EnhancerModWiki/blob/main/Exploration/Screenshots/Structures/Cold%20Ruins/2024-02-12_20.27.38.png)
 ## Badlands Outpost
 ![](https://github.com/GreyL1me/EnhancerModWiki/blob/main/Exploration/Screenshots/Structures/Badlands%20Outpost/2024-02-12_20.30.27.png)
+![](https://github.com/GreyL1me/EnhancerModWiki/blob/main/Exploration/Screenshots/Structures/Badlands%20Outpost/2024-02-12_20.46.27.png)
 ## Savanna Trail Ruins
 ![](https://github.com/GreyL1me/EnhancerModWiki/blob/main/Exploration/Screenshots/Structures/Savanna%20Trail%20Ruins/2024-02-12_20.39.47.png)
 ![](https://github.com/GreyL1me/EnhancerModWiki/blob/main/Exploration/Screenshots/Structures/Savanna%20Trail%20Ruins/2024-02-12_20.33.24.png)
